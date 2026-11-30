@@ -795,6 +795,24 @@
       "code": "relichunter",
         "type": "positive",
         "attributes": { }
+  },
+  {
+    "code": "warmbeds",
+      "type": "positive",
+      "attributes": { }
+  },
+  {
+    "code": "brewer",
+      "type": "positive",
+      "attributes": { }
+  },
+  {
+    "code": "chef",
+      "type": "positive",
+      "attributes": {
+        "cookingExtra": 0.3,
+        "cookingSpeed": 0.3
+      }
   }
   
 ]

@@ -175,6 +175,22 @@
 			{ "type": "item", "code": "game:bandage-clean" },
 			{ "type": "item", "code": "game:bandage-clean" }
 		]
+	},
+	{
+		"code": "innkeeper",
+		"op": "addmerge",
+		"traits": ["chef", "brewer", "warmbeds", "wellfed", "burly", "citizen", "speluncaphobic", "awkward stance"],
+		"gear": [
+			{ "type": "item", "code": "game:clothes-upperbody-marketeer" },
+			{ "type": "item", "code": "game:clothes-lowerbody-workmans-gown" },
+			{ "type": "item", "code": "game:clothes-nadiya-foot-innkeeper" },
+			{ "type": "item", "code": "game:clothes-waist-peasantapron" },
+			{ "type": "item", "code": "game:clothes-shoulder-apronplain"},
+			{ "type": "item", "code": "game:club-generic-wood"},
+			{ "type": "block", "code": "game:claypot-black-fired"},
+			{ "type": "block", "code": "game:bowl-black-fired"},
+			{ "type": "block", "code": "game:jug-black-fired"}
+		]
 	}
 	
 
